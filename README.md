@@ -2,24 +2,32 @@
 
 > **Hacker House Goa 2026 – Task #1: Build HHGoa Frame / ID Card Generator**
 
-A web-based photo frame generator created for **Hacker House Goa 2026**.  
+A web-based photo frame generator created for **Hacker House Goa 2026**.
+
 The application allows builders to upload their photo, customize the official Hacker House Goa frame, add builder details, and download/share their framed photo.
 
-## 🚀 Live Demo
+## 🚀 Project Demo
 
-[Open the Photo Frame Generator](https://ai.studio/)
+🔗 **Google AI Studio App:**  
+https://ai.studio/apps/bd1eb0cc-3911-49b2-bdcb-49caa9545af6
+
+> The project is currently hosted as a Google AI Studio app. A separate production deployment requires billing.
+
+## 📸 Project Preview
+
+The application provides an interactive interface where users can upload their photo, customize the frame, and generate a Hacker House Goa 2026 branded image.
 
 ## ✨ Features
 
 - 📸 Upload and preview a personal photo
-- 🖼️ Generate an official Hacker House Goa 2026 photo frame
+- 🖼️ Generate a Hacker House Goa 2026 photo frame
 - 🎨 Multiple frame themes
 - 📐 Multiple aspect ratios:
   - 1:1 Square
   - 4:5 Portrait
   - 9:16 Story
 - 👤 Add builder information
-- 🏷️ Add Hacker House Goa 2026 branding
+- 🏷️ Hacker House Goa 2026 branding
 - 📍 Optional Goa location/GPS information
 - 🏆 Hacker House Goa Task #1 badge
 - 📥 Download the final framed image
@@ -36,7 +44,7 @@ The application allows builders to upload their photo, customize the official Ha
 - Vite
 - Tailwind CSS
 - HTML Canvas API
-- Gemini / Google AI Studio
+- Google AI Studio / Gemini
 - Browser APIs for image processing and sharing
 
 ## 📂 Project Structure
