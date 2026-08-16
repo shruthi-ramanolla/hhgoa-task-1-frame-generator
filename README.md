@@ -1,85 +1,122 @@
-You can inspect the complete project from my public GitHub repository:
+# 🌴 Hacker House Goa 2026 — Photo Frame Generator
 
-https://github.com/shruthi-ramanolla/hhgoa-task-1-frame-generator
+> **Hacker House Goa 2026 — Task #1: Photo Frame / ID Card Generator**
 
-Please inspect the repository thoroughly before writing the README.
+A creative web-based photo frame generator built for **Hacker House Goa 2026**. Upload a photo, customize it with a Goa-inspired Hacker House frame, preview the result, and download or share your final framed photo.
 
-Specifically inspect:
+---
 
-package.json
-src/App.tsx
-src/components/
-src/utils/
-src/index.css
-types.ts
-main.tsx
-vite.config.ts
-tsconfig.json
-metadata.json
-.env.example
-Do NOT inspect, reproduce, or request any real .env secrets.
+## 🚀 Live Demo
 
-After inspecting the repository, create a polished, professional README.md specifically for Hacker House Goa 2026 Task #1.
+🔗 **[Open the Hacker House Goa Photo Frame Generator](https://ais-pre-wo4456euohqb5ibojocpfx-446455432070.asia-southeast1.run.app)**
 
-Use only features and technologies that are actually present in the repository. Do not invent features.
+---
 
-Project information:
+## 💻 GitHub Repository
 
-Hackathon:
-Hacker House Goa 2026
+🔗 **[View Source Code on GitHub](https://github.com/shruthi-ramanolla/hhgoa-task-1-frame-generator)**
 
-Task:
-Task #1 – Photo Frame / ID Card Generator
+---
 
-Live Demo:
-https://ais-pre-wo4456euohqb5ibojocpfx-446455432070.asia-southeast1.run.app
+## 🎯 About the Project
 
-GitHub:
-https://github.com/shruthi-ramanolla/hhgoa-task-1-frame-generator
+This project was created as part of **Hacker House Goa 2026 — Task #1**.
 
-Builder:
-Shruthi Ramanolla
+The goal is to create an interactive photo frame generator that allows participants to turn their personal photo into a **Hacker House Goa 2026 themed identity/photo frame** that can be shared online.
 
-Required hashtag:
-#FramedInGoa
+The design combines:
 
-The README should be visually polished and suitable for a hackathon reviewer.
+🌴 Goa-inspired visuals  
+💻 Hacker/technology aesthetics  
+🎨 Modern event branding  
+📸 Personal photography  
+🚀 Builder culture  
 
-Include:
+The required hashtag for the task is:
 
-Project title
-Short tagline
-Live Demo
-GitHub Repository
-Project overview
-Hacker House Goa Task #1 context
-Problem/task
-How it works
-Actual features from the code
-Design concept
-User flow
-Actual tech stack
-Project structure
-Installation/setup
-Environment variables using placeholders only
-Security note about .env
-Social sharing
-Hackathon information
-Builder information
-Future improvements
-Professional closing
-Make it clean and impressive using Markdown, tables, badges where appropriate, and screenshots/placeholders only if they actually exist.
+**#FramedInGoa**
 
-Do not:
+---
 
-Invent features
-Invent technologies
-Claim official Hacker House Goa affiliation
-Claim features that aren't implemented
-Include API keys
-Include .env contents
-Claim anything is production-ready unless the repository supports that claim
-Return the final README.md as one complete Markdown block that I can copy directly into GitHub.
+## ✨ Features
 
+### 📸 Photo Upload
 
-I’ll inspect the repository files first, then draft the README from what’s actually in the code
+- Upload a personal photo
+- Preview the uploaded image
+- Replace the uploaded photo
+- Reset the current selection
+
+### 🎨 Frame Customization
+
+Choose from multiple frame styles and customize the appearance of your generated photo.
+
+The design incorporates:
+
+- Hacker House Goa 2026 branding
+- Goa-inspired elements
+- Technology-inspired graphics
+- Decorative shapes and patterns
+- `#FramedInGoa`
+
+### 📐 Aspect Ratios
+
+The generator supports different formats for different sharing platforms:
+
+- **1:1 — Square**
+- **4:5 — Portrait**
+- **9:16 — Story**
+
+### 🖼️ Photo Adjustments
+
+The frame editor provides controls for positioning and adjusting the uploaded photograph so it fits naturally inside the selected frame.
+
+### 📥 Download
+
+Generate and download the final framed image directly from the application.
+
+### 📱 Social Sharing
+
+The application provides sharing options for:
+
+- 𝕏 X
+- LinkedIn
+- Instagram
+
+It also provides a promotional caption containing the required:
+
+`#FramedInGoa`
+
+---
+
+## 🎨 Design Concept
+
+The visual direction combines the relaxed atmosphere of **Goa** with the energy of a **technology/hacker event**.
+
+The frame uses elements inspired by:
+
+- 🌴 Tropical Goa
+- 🌊 Coastal/wave aesthetics
+- 💻 Technology and code
+- 📐 Geometric patterns
+- 🎨 Modern pastel colors
+- 🚀 Builder culture
+
+The uploaded photograph remains the main focus while the frame provides the Hacker House Goa identity around it.
+
+---
+
+## 🔄 How It Works
+
+```text
+Upload Photo
+     ↓
+Choose Frame
+     ↓
+Select Aspect Ratio
+     ↓
+Adjust Photo
+     ↓
+Preview Final Frame
+     ↓
+Download / Share
