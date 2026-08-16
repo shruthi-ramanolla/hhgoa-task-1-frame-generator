@@ -1,70 +1,85 @@
-# Hacker House Goa 2026 – Photo Frame Generator 🌴📸
+You can inspect the complete project from my public GitHub repository:
 
-> **Hacker House Goa 2026 – Task #1: Build HHGoa Frame / ID Card Generator**
+https://github.com/shruthi-ramanolla/hhgoa-task-1-frame-generator
 
-A web-based photo frame generator created for **Hacker House Goa 2026**.
+Please inspect the repository thoroughly before writing the README.
 
-The application allows builders to upload their photo, customize the official Hacker House Goa frame, add builder details, and download/share their framed photo.
+Specifically inspect:
 
-## 🚀 Project Demo
+package.json
+src/App.tsx
+src/components/
+src/utils/
+src/index.css
+types.ts
+main.tsx
+vite.config.ts
+tsconfig.json
+metadata.json
+.env.example
+Do NOT inspect, reproduce, or request any real .env secrets.
 
-🔗 **Google AI Studio App:**  
-https://ai.studio/apps/bd1eb0cc-3911-49b2-bdcb-49caa9545af6
+After inspecting the repository, create a polished, professional README.md specifically for Hacker House Goa 2026 Task #1.
 
-> The project is currently hosted as a Google AI Studio app. A separate production deployment requires billing.
+Use only features and technologies that are actually present in the repository. Do not invent features.
 
-## 📸 Project Preview
+Project information:
 
-The application provides an interactive interface where users can upload their photo, customize the frame, and generate a Hacker House Goa 2026 branded image.
+Hackathon:
+Hacker House Goa 2026
 
-## ✨ Features
+Task:
+Task #1 – Photo Frame / ID Card Generator
 
-- 📸 Upload and preview a personal photo
-- 🖼️ Generate a Hacker House Goa 2026 photo frame
-- 🎨 Multiple frame themes
-- 📐 Multiple aspect ratios:
-  - 1:1 Square
-  - 4:5 Portrait
-  - 9:16 Story
-- 👤 Add builder information
-- 🏷️ Hacker House Goa 2026 branding
-- 📍 Optional Goa location/GPS information
-- 🏆 Hacker House Goa Task #1 badge
-- 📥 Download the final framed image
-- 📱 Instagram sharing workflow
-- 💼 LinkedIn sharing support
-- 𝕏 X sharing support
-- 📋 One-click promotional caption copying
-- #️⃣ Mandatory `#FramedInGoa` hashtag support
+Live Demo:
+https://ais-pre-wo4456euohqb5ibojocpfx-446455432070.asia-southeast1.run.app
 
-## 🛠️ Tech Stack
+GitHub:
+https://github.com/shruthi-ramanolla/hhgoa-task-1-frame-generator
 
-- React
-- TypeScript
-- Vite
-- Tailwind CSS
-- HTML Canvas API
-- Google AI Studio / Gemini
-- Browser APIs for image processing and sharing
+Builder:
+Shruthi Ramanolla
 
-## 📂 Project Structure
+Required hashtag:
+#FramedInGoa
 
-```text
-src/
-├── components/
-│   ├── ActionAndShare.tsx
-│   ├── Footer.tsx
-│   ├── FrameEditor.tsx
-│   ├── Header.tsx
-│   ├── HeroUpload.tsx
-│   └── InstagramModal.tsx
-│
-├── utils/
-│   ├── canvasRenderer.ts
-│   ├── sampleImages.ts
-│   └── sharing.ts
-│
-├── App.tsx
-├── index.css
-├── main.tsx
-└── types.ts
+The README should be visually polished and suitable for a hackathon reviewer.
+
+Include:
+
+Project title
+Short tagline
+Live Demo
+GitHub Repository
+Project overview
+Hacker House Goa Task #1 context
+Problem/task
+How it works
+Actual features from the code
+Design concept
+User flow
+Actual tech stack
+Project structure
+Installation/setup
+Environment variables using placeholders only
+Security note about .env
+Social sharing
+Hackathon information
+Builder information
+Future improvements
+Professional closing
+Make it clean and impressive using Markdown, tables, badges where appropriate, and screenshots/placeholders only if they actually exist.
+
+Do not:
+
+Invent features
+Invent technologies
+Claim official Hacker House Goa affiliation
+Claim features that aren't implemented
+Include API keys
+Include .env contents
+Claim anything is production-ready unless the repository supports that claim
+Return the final README.md as one complete Markdown block that I can copy directly into GitHub.
+
+
+I’ll inspect the repository files first, then draft the README from what’s actually in the code
