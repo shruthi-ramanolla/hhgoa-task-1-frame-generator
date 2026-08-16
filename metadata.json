@@ -1,0 +1,6 @@
+{
+  "name": "Hacker House Goa 2026 - Photo Frame Generator",
+  "description": "Task 1 Photo Frame Generator for Hacker House Goa 2026. Frame your moment, download high-res photos, and share your builder journey with #FramedInGoa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

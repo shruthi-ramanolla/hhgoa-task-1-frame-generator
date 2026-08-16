@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-display: 'Outfit', 'Plus Jakarta Sans', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #FAF8F5;
+  background-image: 
+    radial-gradient(at 10% 10%, rgba(167, 243, 208, 0.35) 0px, transparent 50%),
+    radial-gradient(at 90% 15%, rgba(254, 215, 170, 0.35) 0px, transparent 45%),
+    radial-gradient(at 50% 90%, rgba(254, 205, 211, 0.22) 0px, transparent 50%),
+    radial-gradient(at 85% 85%, rgba(209, 250, 229, 0.3) 0px, transparent 45%);
+  background-attachment: fixed;
+  color: #064E3B;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono {
+  font-family: var(--font-mono);
+}
+
+/* Custom soft pastel highlights */
+.glow-mint {
+  box-shadow: 0 10px 30px -5px rgba(5, 150, 105, 0.12);
+}
+
+.glow-peach {
+  box-shadow: 0 10px 30px -5px rgba(249, 115, 22, 0.12);
+}
+
+.glow-pastel {
+  box-shadow: 0 15px 35px -5px rgba(6, 78, 59, 0.08);
+}
+
+/* Smooth custom range slider */
+input[type=range] {
+  accent-color: #059669;
+}
+
+
